@@ -358,9 +358,13 @@ Supported targets:
 
 ### Git
 
-| Keymap       | Action                          | Mode   | Source                 |
-| ------------ | ------------------------------- | ------ | ---------------------- |
-| `<leader>gb` | Show git blame for line (float) | Normal | nvim-mini/mini.git.lua |
+| Keymap          | Action                          | Mode   | Source                     |
+| --------------- | ------------------------------- | ------ | -------------------------- |
+| `<leader>gb`    | Show git blame for line (float) | Normal | nvim-mini/mini.git.lua     |
+| `<leader>ld` 🔸 | Open diff UI                    | Normal | sindrets/diffview.nvim.lua |
+| `<leader>lb`    | Open diff UI for the branch     | Normal | sindrets/diffview.nvim.lua |
+| `<leader>lh`    | Open file history UI            | Normal | sindrets/diffview.nvim.lua |
+| `<leader>lq`    | Close diff UI                   | Normal | sindrets/diffview.nvim.lua |
 
 ### Quickfix
 

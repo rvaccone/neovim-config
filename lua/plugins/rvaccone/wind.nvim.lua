@@ -1,5 +1,11 @@
 return {
 	"rvaccone/wind.nvim",
 	---@type WindConfig
-	opts = {},
+	opts = {
+		windows = {
+			excluded = {
+				filetypes = { "neo-tree", "netrw", "DiffviewFiles", "DiffviewFileHistory" },
+			},
+		},
+	},
 }
