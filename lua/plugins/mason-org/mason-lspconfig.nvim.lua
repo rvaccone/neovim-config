@@ -43,6 +43,7 @@ return {
 					"selene",
 					"shellcheck",
 					"sqruff",
+					"swiftlint",
 					"typos",
 
 					-- Formatters
@@ -51,6 +52,7 @@ return {
 					"prettierd",
 					"shfmt",
 					"stylua",
+					"swiftformat",
 					"tex-fmt",
 
 					-- Tools

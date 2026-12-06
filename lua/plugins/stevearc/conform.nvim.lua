@@ -28,6 +28,7 @@ return {
 			plaintex = { "tex-fmt" },
 			python = { "ruff_format" },
 			sql = { "sqruff" },
+			swift = { "swiftformat" },
 			["*"] = { "trim_whitespace" },
 			["_"] = { "trim_newlines" },
 		},
