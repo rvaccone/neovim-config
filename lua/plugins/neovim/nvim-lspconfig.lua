@@ -31,7 +31,7 @@ return {
 						end,
 					})
 					notify("Added missing imports")
-				end, "Add missing imports", { buffer = bufnr })
+				end, "Add missing imports", { buf = bufnr })
 
 				-- Organize imports
 				map("<leader>io", function()
@@ -42,7 +42,7 @@ return {
 
 					lsp.buf_request_sync(0, "workspace/executeCommand", params, 1000)
 					notify("Organized imports")
-				end, "Organize imports", { buffer = bufnr })
+				end, "Organize imports", { buf = bufnr })
 			end,
 		})
 
@@ -81,7 +81,7 @@ return {
 						},
 					})
 					notify("Organized imports")
-				end, "Organize imports", { buffer = bufnr })
+				end, "Organize imports", { buf = bufnr })
 			end,
 		})
 

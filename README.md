@@ -249,7 +249,6 @@ Supported targets:
 | `<leader>bd`       | Release the current breath         | Normal, Visual | rvaccone/wind.nvim.lua          |
 | `<leader>bc`       | Clear all breaths                  | Normal, Visual | rvaccone/wind.nvim.lua          |
 | `` <leader>b` ``   | Toggle current and previous layout | Normal, Visual | rvaccone/wind.nvim.lua          |
-| `QQ`               | Close current window               | Normal, Visual | keymaps/quit.lua                |
 
 > [!NOTE]
 > You can also use the `q` key to close the floating parent directory.

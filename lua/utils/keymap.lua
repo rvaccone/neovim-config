@@ -24,7 +24,7 @@ end
 ---@param lhs string left-hand side (the key combo)
 ---@param rhs string|function right-hand side (the action)
 ---@param desc string description
----@param opts? table optional overrides (mode, buffer, etc.)
+---@param opts? table optional overrides (mode, buf, etc.)
 function M.map(lhs, rhs, desc, opts)
 	local options = tbl_extend("force", {
 		desc = desc,
