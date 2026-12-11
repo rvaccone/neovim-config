@@ -42,58 +42,58 @@ api.nvim_create_autocmd("LspAttach", {
 	---@return nil
 	callback = function(event)
 		-- Definition
-		map("gd", buf.definition, "Go to definition", { buffer = event.buf })
+		map("gd", buf.definition, "Go to definition", { buf = event.buf })
 
 		map("<leader>gd", function()
 			open_lsp_location_in_new_window("definition", "vsplit")
-		end, "Go to definition in a new window", { buffer = event.buf })
+		end, "Go to definition in a new window", { buf = event.buf })
 
 		map("<leader>vgd", function()
 			open_lsp_location_in_new_window("definition", "split")
-		end, "Go to definition in a new vertical window", { buffer = event.buf })
+		end, "Go to definition in a new vertical window", { buf = event.buf })
 
 		-- Declaration
-		map("gD", buf.declaration, "Go to declaration", { buffer = event.buf })
+		map("gD", buf.declaration, "Go to declaration", { buf = event.buf })
 
 		map("<leader>gD", function()
 			open_lsp_location_in_new_window("declaration", "vsplit")
-		end, "Go to declaration in a new window", { buffer = event.buf })
+		end, "Go to declaration in a new window", { buf = event.buf })
 
 		map("<leader>vgD", function()
 			open_lsp_location_in_new_window("declaration", "split")
-		end, "Go to declaration in a new vertical window", { buffer = event.buf })
+		end, "Go to declaration in a new vertical window", { buf = event.buf })
 
 		-- Implementation
-		map("gi", telescope_builtin.lsp_implementations, "Go to implementation", { buffer = event.buf })
+		map("gi", telescope_builtin.lsp_implementations, "Go to implementation", { buf = event.buf })
 
 		-- Type Definition
-		map("gt", buf.type_definition, "Go to type definition", { buffer = event.buf })
+		map("gt", buf.type_definition, "Go to type definition", { buf = event.buf })
 
 		map("<leader>gt", function()
 			open_lsp_location_in_new_window("type_definition", "vsplit")
-		end, "Go to type definition in a new window", { buffer = event.buf })
+		end, "Go to type definition in a new window", { buf = event.buf })
 
 		map("<leader>vgt", function()
 			open_lsp_location_in_new_window("type_definition", "split")
-		end, "Go to type definition in a new vertical window", { buffer = event.buf })
+		end, "Go to type definition in a new vertical window", { buf = event.buf })
 
 		-- References
-		map("gr", telescope_builtin.lsp_references, "Show references", { buffer = event.buf })
+		map("gr", telescope_builtin.lsp_references, "Show references", { buf = event.buf })
 
 		-- Documentation
-		map("K", buf.hover, "Show hover documentation", { buffer = event.buf })
-		map("gs", buf.signature_help, "Show signature help", { buffer = event.buf })
+		map("K", buf.hover, "Show hover documentation", { buf = event.buf })
+		map("gs", buf.signature_help, "Show signature help", { buf = event.buf })
 
 		-- Symbols
-		map("<leader>sb", telescope_builtin.lsp_document_symbols, "Show document symbols", { buffer = event.buf })
+		map("<leader>sb", telescope_builtin.lsp_document_symbols, "Show document symbols", { buf = event.buf })
 
-		map("<leader>sB", telescope_builtin.lsp_workspace_symbols, "Show workspace symbols", { buffer = event.buf })
+		map("<leader>sB", telescope_builtin.lsp_workspace_symbols, "Show workspace symbols", { buf = event.buf })
 
 		-- Code actions
-		map("<leader>lr", "<cmd>lsp restart<cr>", "LSP restart", { buffer = event.buf })
+		map("<leader>lr", "<cmd>lsp restart<cr>", "LSP restart", { buf = event.buf })
 
-		map("<leader>a", buf.code_action, "Code action", { mode = { "n", "v" }, buffer = event.buf })
+		map("<leader>a", buf.code_action, "Code action", { mode = { "n", "v" }, buf = event.buf })
 
-		map("<leader>rn", buf.rename, "Rename symbol", { buffer = event.buf })
+		map("<leader>rn", buf.rename, "Rename symbol", { buf = event.buf })
 	end,
 })

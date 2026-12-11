@@ -39,9 +39,7 @@ local function blame_line_float()
 		end
 	end
 
-	for _, key in ipairs({ "q", "<Esc>" }) do
-		vim.keymap.set("n", key, close, { buffer = buf, nowait = true, silent = true })
-	end
+	vim.keymap.set("n", { "q", "<Esc>" }, close, { buf = buf, nowait = true, silent = true })
 
 	api.nvim_create_autocmd({ "CursorMoved", "InsertEnter", "BufLeave" }, {
 		once = true,

@@ -1,6 +1,6 @@
 -- Setup localized vim variables
 local api = vim.api
-local highlight = vim.highlight
+local hl = vim.hl
 local opt_local = vim.opt_local
 
 -- Import required modules
@@ -13,7 +13,7 @@ function M.setup()
 	api.nvim_create_autocmd("TextYankPost", {
 		group = api.nvim_create_augroup("highlight_yank", { clear = true }),
 		callback = function()
-			highlight.on_yank({ higroup = "Visual", timeout = 200 })
+			hl.hl_op({ higroup = "Visual", timeout = 200 })
 		end,
 	})
 
@@ -22,7 +22,7 @@ function M.setup()
 		group = api.nvim_create_augroup("lazy_filetype", { clear = true }),
 		pattern = "lazy",
 		callback = function(event)
-			map("<esc>", "<cmd>close<cr>", "Close Lazy", { buffer = event.buf })
+			map("<esc>", "<cmd>close<cr>", "Close Lazy", { buf = event.buf })
 		end,
 	})
 

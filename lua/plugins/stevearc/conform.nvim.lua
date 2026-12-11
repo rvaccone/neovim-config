@@ -50,7 +50,7 @@ return {
 				map("<leader>io", function()
 					require("conform").format({ bufnr = event.buf, formatters = { "ruff_organize_imports" } })
 					vim.notify("Organized imports")
-				end, "Python organize imports", { buffer = event.buf })
+				end, "Python organize imports", { buf = event.buf })
 			end,
 		})
 	end,

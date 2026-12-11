@@ -4,7 +4,7 @@ return {
 	opts = {
 		windows = {
 			excluded = {
-				filetypes = { "neo-tree", "netrw", "DiffviewFiles", "DiffviewFileHistory" },
+				filetypes = { "neo-tree", "netrw", "directory", "DiffviewFiles", "DiffviewFileHistory" },
 			},
 		},
 	},
